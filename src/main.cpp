@@ -107,13 +107,15 @@ void init(Server* server, const startup_options& options)
     server->subcompositor = wlr_subcompositor_create(server->display);
     wlr_data_device_manager_create(server->display);
     wlr_export_dmabuf_manager_v1_create(server->display);
-    wlr_screencopy_manager_v1_create(server->display);
     wlr_data_control_manager_v1_create(server->display);
     wlr_viewporter_create(server->display);
     wlr_single_pixel_buffer_manager_v1_create(server->display);
     wlr_fractional_scale_manager_v1_create(server->display, 1);
     wlr_presentation_create(server->display, server->backend, 2);
     wlr_alpha_modifier_v1_create(server->display);
+    wlr_ext_image_copy_capture_manager_v1_create(server->display, 1);
+    wlr_ext_output_image_capture_source_manager_v1_create(server->display, 1);
+    wlr_ext_foreign_toplevel_image_capture_source_manager_v1_create(server->display, 1);
 
     server->output_manager = wlr_output_manager_v1_create(server->display);
     server->listeners.listen(&server->output_manager->events.apply, server, output_manager_apply);
