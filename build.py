@@ -155,7 +155,7 @@ generate_wayland_protocols()
 
 # -----------------------------------------------------------------------------
 
-build_type   = "Debug" if not args.release else "Release"
+build_type   = "Debug" if not args.release else "RelWithDebInfo"
 c_compiler   = "clang"
 cxx_compiler = "clang++"
 linker_type  = "MOLD"
