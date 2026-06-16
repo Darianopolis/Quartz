@@ -97,7 +97,6 @@ target_sources(            ${PROJECT_NAME} PUBLIC
     src/client.cpp
     src/script.cpp
     src/bind.cpp
-    src/watchdog.cpp
     src/background.cpp
     src/borders.cpp
     src/dbus.cpp

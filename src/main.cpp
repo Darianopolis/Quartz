@@ -267,11 +267,7 @@ void run(Server* server, const startup_options& options)
 
     dbus_init(server);
 
-    watchdog_init(server);
-
     wl_display_run(server->display);
-
-    watchdog_start_shutdown();
 }
 
 void cleanup(Server* server)

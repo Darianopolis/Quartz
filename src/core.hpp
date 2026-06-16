@@ -535,11 +535,6 @@ struct CursorSurface : Surface
 
 void server_request_quit(Server*, bool force);
 
-// ---- Watchdog ---------------------------------------------------------------
-
-void watchdog_init(Server*);
-void watchdog_start_shutdown();
-
 // ---- Binds ------------------------------------------------------------------
 
 Modifiers mod_from_string(std::string_view name);
